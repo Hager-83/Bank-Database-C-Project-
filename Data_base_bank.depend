@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1726613506 source:d:\embedded\2_ms_mohammed_zaglol\c\codes\data_base_bank\main.c
+	<stdio.h>
+	<stdlib.h>
+	"Data_base_bank.h"
+
+1726613485 source:d:\embedded\2_ms_mohammed_zaglol\c\codes\data_base_bank\data_base_bank.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"Data_base_bank.h"
+
+1726613742 d:\embedded\2_ms_mohammed_zaglol\c\codes\data_base_bank\data_base_bank.h
+
